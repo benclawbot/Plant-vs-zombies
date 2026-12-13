@@ -1,5 +1,8 @@
 # Plants vs. Zombies — Lawn Defense
 
+![Lawn Defense · Project House](assets/project-house-cover.webp)
+
+
 This repository contains the complete application source, tests, and build configuration synchronized from the published Lawn Defense Site. Large generated media files (sprite atlases, app artwork, icons, and MP3 tracks) are not included in this GitHub copy; the published Site retains its complete runtime asset bundle. As a result, this copy can be inspected and its code can be built, but it needs the media bundle before it can run as a complete local game.
 
 A browser fan recreation built with Three.js, generated sprite artwork, procedural mesh animation, and synthesized sound effects. Run with Node 20.19+ or 22.12+:
