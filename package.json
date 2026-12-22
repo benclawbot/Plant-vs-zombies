@@ -10,7 +10,7 @@
     "test": "node --test test/game.test.js test/pwa.test.js test/panel-navigation.test.js"
   },
   "dependencies": {
-    "three": "^0.180.0"
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "vite": "^7.1.0"
